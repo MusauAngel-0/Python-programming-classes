@@ -1,4 +1,4 @@
-print("Hello World")
+"""print("Hello World")
 
 
 #First variable
@@ -72,3 +72,28 @@ print(7//2)
 print(10 ** 2)
 print(100 ** 0.5)
 print (100 ** (1/3))
+1/2)print(100**
+"""
+#OPERATORS
+print(100 > 50)
+print(100 < 50)
+print(100 <= 50)
+print(100 >= 50)
+print(100 != 50)
+      
+ #INPUT AND OUPUT
+id_number =input("Enter ID number: ")
+print("id_number") 
+print(id_number)     
+print("Your ID number is: " + id_number)
+print(type(id_number))
+id_2 = int(input("Enter id_2:"))
+print(type(id_2))
+#DATA STRUCTURES
+#lists []
+#Can be edited and separated by comma.
+#Tuples ()
+#Cant be edited
+#Sets {}
+#No duplicates allowe. Unordered, can't access by position.
+#Dictionaries {"key": value}
