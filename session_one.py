@@ -75,7 +75,7 @@ print (100 ** (1/3))
 1/2)print(100**
 """
 #OPERATORS
-print(100 > 50)
+'''print(100 > 50)
 print(100 < 50)
 print(100 <= 50)
 print(100 >= 50)
@@ -91,9 +91,29 @@ id_2 = int(input("Enter id_2:"))
 print(type(id_2))
 #DATA STRUCTURES
 #lists []
-#Can be edited and separated by comma.
+#Can be edited and separated by comma.Allow duplicates
 #Tuples ()
 #Cant be edited
 #Sets {}
-#No duplicates allowe. Unordered, can't access by position.
+#No duplicates allowed. Unordered, can't access by position.Mutable
 #Dictionaries {"key": value}
+#Ordered and mutable
+'''
+
+# To add items use .append,.insert(1,"data B")
+'''
+'''
+#Indexing and slicing
+
+Fruits=["Apple","banana","Mango","Pineapple"]
+print(Fruits[0])
+print(Fruits[0:2])#The firstt value is inclusive and he last one is exclusive
+
+print(Fruits)
+print(Fruits[-1]) #From the right,to he left, indexing is -. From the left to right,it sarts at 0
+
+print(Fruits[1:3])
+print(Fruits[2:])
+print(Fruits[::2])
+print(Fruits[:2])
+print(Fruits[-1:])
